@@ -2,3 +2,4 @@
 
 Yarian Rivera-Avila
 
+Run: python3 aggregate.py
